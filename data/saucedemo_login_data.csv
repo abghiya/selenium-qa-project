@@ -1,0 +1,7 @@
+username,password,expected,description
+standard_user,secret_sauce,PASS,Login valid standard user
+locked_out_user,secret_sauce,FAIL,Login user yang dikunci
+invalid_user,secret_sauce,FAIL,Login username tidak valid
+standard_user,wrongpassword,FAIL,Login password salah
+,secret_sauce,FAIL,Login username kosong
+standard_user,,FAIL,Login password kosong
